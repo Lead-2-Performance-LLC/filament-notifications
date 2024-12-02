@@ -1,0 +1,76 @@
+{
+    "name": "ralphjsmit/laravel-filament-notifications",
+    "description": "Powerful notifications for Filament Admin.",
+    "keywords": [
+        "ralphjsmit",
+        "laravel",
+        "laravel-filament-notifications"
+    ],
+    "homepage": "https://github.com/ralphjsmit/laravel-filament-notifications",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ralph J. Smit",
+            "email": "rjs@ralphjsmit.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "filament/filament": "^3.0",
+        "illuminate/contracts": "^10.0|^11.0",
+        "ralphjsmit/packages": "dev-main",
+        "spatie/invade": "^1.1|^2.0",
+        "spatie/laravel-package-tools": "^1.9.2"
+    },
+    "require-dev": {
+        "nesbot/carbon": "^2.66|^3.0",
+        "friendsofphp/php-cs-fixer": "^3.8",
+        "nunomaduro/collision": "^7.0|^8.0",
+        "orchestra/testbench": "^8.0|^9.0",
+        "pestphp/pest": "^1.21|^2.0",
+        "pestphp/pest-plugin-laravel": "^1.1|^2.0",
+        "phpunit/phpunit": "^9.5|^10.0",
+        "spatie/laravel-ray": "^1.26"
+    },
+    "autoload": {
+        "psr-4": {
+            "RalphJSmit\\Filament\\Notifications\\": "src",
+            "RalphJSmit\\Filament\\Notifications\\Database\\Factories\\": "database/factories"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "RalphJSmit\\Filament\\Notifications\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "ralphjsmit/packages": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "RalphJSmit\\Filament\\Notifications\\NotificationsServiceProvider"
+            ],
+            "aliases": {
+                "Notifications": "RalphJSmit\\Filament\\Notifications\\Facades\\Notifications"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "repositories": [
+        {
+            "type": "path",
+            "url": "../../ralphjsmit/packages"
+        }
+    ]
+}
