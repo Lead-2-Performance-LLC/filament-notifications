@@ -19,7 +19,7 @@
         "php": "^8.0",
         "filament/filament": "^3.0",
         "illuminate/contracts": "^10.0|^11.0",
-        "ralphjsmit/packages": "^1.4",
+        "ralphjsmit/packages": "dev-main",
         "spatie/invade": "^1.1|^2.0",
         "spatie/laravel-package-tools": "^1.9.2"
     },
@@ -69,8 +69,8 @@
     "prefer-stable": true,
     "repositories": [
         {
-            "type": "composer",
-            "url": "https://satis.ralphjsmit.com"
+            "type": "vcs",
+            "url": "https://github.com/Lead-2-Performance/filament-packages-plugin"
         }
     ]
 }
