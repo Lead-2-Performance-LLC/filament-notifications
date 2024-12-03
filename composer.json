@@ -6,7 +6,7 @@
         "laravel",
         "laravel-filament-notifications"
     ],
-    "homepage": "https://github.com/ralphjsmit/laravel-filament-notifications",
+    "homepage": "https://github.com/Lead-2-Performance/filament-notifications",
     "license": "MIT",
     "authors": [
         {
@@ -68,6 +68,10 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/Lead-2-Performance/filament-notifications"
+        },
         {
             "type": "vcs",
             "url": "https://github.com/Lead-2-Performance/filament-packages-plugin"
